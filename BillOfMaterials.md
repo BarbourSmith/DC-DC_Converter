@@ -2,3 +2,7 @@
 # Bill Of Materials 
  |Part|Number Needed|Price|Source| 
  |----|----------|-----|-----|
+|YRDZXG 12V 5A 60W 24V to 12V Step-Down Power Adapter|1|$9.99|[Amazon](https://www.amazon.com/dp/B0CSPK54RC?tag=maslowcnc01-20)|
+|Total: |1|$9.99| |
+
+_Amazon links in this list are affiliate links to fund development_
